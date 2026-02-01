@@ -1,0 +1,12 @@
+{
+  "name": "test-claude-code",
+  "version": "1.0.0",
+  "description": "Test project for Claude Code integration",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": ["claude", "code", "test"],
+  "author": "Codey",
+  "license": "MIT"
+}
